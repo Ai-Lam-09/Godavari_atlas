@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Godavari Basin Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Instrument Sans carries the whole interface: one voice, with weight and
+         size doing the work. IBM Plex Mono is kept for coordinates and record IDs
+         only. Noto covers Devanagari and Telugu, which previously fell back to
+         whatever the system happened to have. -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- leaflet.markercluster is imported from npm in MainMap.jsx. The CDN copy
+         that used to load here ran before Leaflet was on the page and threw
+         "L is not defined" on every navigation. -->
+  </head>
+  <body class="overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

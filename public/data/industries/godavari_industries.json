@@ -1,0 +1,2363 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.5985303401107,
+          16.542011758284897
+        ]
+      },
+      "properties": {
+        "name": "Raja Rajeshwarii Enterprises",
+        "address": "40-15/2-6/1, BRUINDAVAN COLONY, Punnamathota, VIJAYAWADA",
+        "type": "Cement",
+        "category": "RED",
+        "reg_date": "02-01-2024",
+        "login_id": "Raja5453014532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8918994863715,
+          17.6218935064635
+        ]
+      },
+      "properties": {
+        "name": "Chettinad cement corporation private limited",
+        "address": "Vizag Grinding unit, Gaithulapalem, Thallapalem village, kasimkota Mandal Anakapalle",
+        "type": "Cement",
+        "category": "RED",
+        "reg_date": "06-07-2022",
+        "login_id": "Chet5442147838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.35,
+          17.83
+        ]
+      },
+      "properties": {
+        "name": "POP POWDER COMPANY",
+        "address": "Boddapalem, vellanki-panchayat, anandapuram, Visakhapatnam-531163",
+        "type": "Cement",
+        "category": "RED",
+        "reg_date": "14-02-2021",
+        "login_id": "POP5441560847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7366984796081,
+          17.02207712369894
+        ]
+      },
+      "properties": {
+        "name": "THE ANDHRA SUGARS LTD. CHEMICALS AND FERTILISERS DIVISION SAGGONDA",
+        "address": "CHEMICALS AND FERTILISERS DIVISION, SAGGONDA, GOPALAPURAM MANDAL",
+        "type": "Chlor Alkali",
+        "category": "RED",
+        "reg_date": "14-09-2021",
+        "login_id": "THE5461757141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.4259969980258,
+          16.893055191686926
+        ]
+      },
+      "properties": {
+        "name": "MS BIOTECH PVT LIMITED",
+        "address": "237/1, NA, AVAPADU, Nallajerla",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "07-11-2024",
+        "login_id": "MSB5453744532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6099100440885,
+          17.148423390071166
+        ]
+      },
+      "properties": {
+        "name": "Capricorn Distillery Private Limited.",
+        "address": "Sy.No.145, Annadevarapeta, Tallapudi",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "20-09-2024",
+        "login_id": "Capr5453640213"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6098027557042,
+          17.148290115619076
+        ]
+      },
+      "properties": {
+        "name": "Capricorn Distillery Private Limited",
+        "address": "Sy.No.145, Annadevarapeta Village, Tallapudi Mandal, East Godavari",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "14-05-2024",
+        "login_id": "Capr5453344939"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.4260211585362,
+          16.89295867330682
+        ]
+      },
+      "properties": {
+        "name": "MS BIOTECH PRIVATE LIMITED",
+        "address": "R.S. No. 237/1, Avapadu, East Godavari, Andhra Pradesh, 534112",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "09-10-2023",
+        "login_id": "MSB5452826523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.0856326816852,
+          17.022074523176517
+        ]
+      },
+      "properties": {
+        "name": "KBK Biotech Pvt Ltd",
+        "address": "Chinnabrahmadevam, East Godavari",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "28-10-2021",
+        "login_id": "KBK5451818035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.9971385596506,
+          16.832470128511833
+        ]
+      },
+      "properties": {
+        "name": "SRI SARVARAYA SUGARS LIMITED",
+        "address": "Chelluru, Chelluru ROAD, Chelluru, Rayavaram",
+        "type": "Distillery (molasses/grain/yeast)",
+        "category": "RED",
+        "reg_date": "03-03-2023",
+        "login_id": "SRI6062483416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.544568151272,
+          16.958777361570533
+        ]
+      },
+      "properties": {
+        "name": "FLORIS CHEMITECH (EXPANSION)",
+        "address": "Ammepalli, Korumamidi Village, Nidadavole Mandal, East Godavari",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "19-05-2023",
+        "login_id": "Flor5452604867"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2731140711109,
+          16.98812631190165
+        ]
+      },
+      "properties": {
+        "name": "COROMANDEL INTERNATIONAL LIMITED (PHOSPHORIC ACID PLANT)",
+        "address": "R.Sy.No.284 & 285, Beach Road, Vakalapudi Village, Kakinada",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "04-10-2022",
+        "login_id": "Coro5452273432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2730711557501,
+          16.988033965693024
+        ]
+      },
+      "properties": {
+        "name": "Coromandel International Limited Kakinada",
+        "address": "3-15/1, BEACH ROAD, Vakalapoodi, Kakinada Rural",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "03-08-2021",
+        "login_id": "Coro5451705082"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2657027839064,
+          16.978920923589953
+        ]
+      },
+      "properties": {
+        "name": "AM GREEN AMMONIA INDIA PRIVATE LIMITED",
+        "address": "kakinada, Kakinada, Kakinada (Rural)",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "30-12-2024",
+        "login_id": "AMG6053878974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2729943529935,
+          16.988054962976314
+        ]
+      },
+      "properties": {
+        "name": "coromandel international ltd",
+        "address": "3-15/1, BEACH ROAD, KAKINADA, Kakinada Rural",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "05-06-2024",
+        "login_id": "coro6053400846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2730512111333,
+          16.988141333271866
+        ]
+      },
+      "properties": {
+        "name": "Coromandel International Limited",
+        "address": "BEACH ROAD, KAKINADA, Kakinada Rural",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "10-05-2024",
+        "login_id": "Coro6053339010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2731247999438,
+          16.988075008460257
+        ]
+      },
+      "properties": {
+        "name": "Coromandel International Limited",
+        "address": "3-15/1",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "14-03-2024",
+        "login_id": "Coro6053190664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.0007649062482,
+          17.214471838658195
+        ]
+      },
+      "properties": {
+        "name": "Sri Srinivasa Ceramic & Agro Industries",
+        "address": "D.No.7-128, Jaggampeta Road, Kattamuru Village, Peddapuram Mandal, Kakinada",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "30-07-2023",
+        "login_id": "Sri6052701553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.1445178983982,
+          17.04853016868396
+        ]
+      },
+      "properties": {
+        "name": "Hanuman Ceramics and Agro Industries",
+        "address": "Sy.No.10/130, Gollagunta Road, Jaggampeta (V&M), Kakinada",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "20-05-2023",
+        "login_id": "Hanu6052604981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2729853250853,
+          16.98800318362219
+        ]
+      },
+      "properties": {
+        "name": "COROMANDEL INTERNATIONAL LIMITED CHANGE OF PRODUCT MIX",
+        "address": "3-15/1, Beach Road, Kakinada, Kakinada Rural, PIN-533003",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "23-02-2023",
+        "login_id": "CORO6052470571"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2739938356567,
+          16.98807500846602
+        ]
+      },
+      "properties": {
+        "name": "COROMANDEL INTERNATIONAL LIMITED (CHANGE OF PRODUCT MIX)",
+        "address": "3-15/1, BEACH ROAD, KAKINADA, Kakinada Rural",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "31-01-2023",
+        "login_id": "Coro6052438627"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2336466845854,
+          17.69060256950458
+        ]
+      },
+      "properties": {
+        "name": "Coromandel International Limited",
+        "address": "1116, Sriharipuram, Malkapuram, Mulagada",
+        "type": "Fertilizer (basic)",
+        "category": "RED",
+        "reg_date": "13-09-2023",
+        "login_id": "Coro5442775794"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8955172576286,
+          16.502270968440467
+        ]
+      },
+      "properties": {
+        "name": "ONGC Tatipaka Mini Refinery",
+        "address": "Oil & Natural Gas Corporation Ltd., (Mini Refinery), Nagaram (V), Mamidikuduru (M)",
+        "type": "Oil Refinery",
+        "category": "RED",
+        "reg_date": "06-01-2023",
+        "login_id": "ONGC5452413215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8955069778728,
+          16.502282390922566
+        ]
+      },
+      "properties": {
+        "name": "OIL AND NATURAL GAS CORPORATION MINI REFINERY",
+        "address": "Nagaram Village, Mamidikuduru Mandal, Dr. B.R.Ambedkar Konaseema District",
+        "type": "Oil Refinery",
+        "category": "RED",
+        "reg_date": "20-11-2023",
+        "login_id": "OIL6062915264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2420670266656,
+          17.690836367755317
+        ]
+      },
+      "properties": {
+        "name": "Hindustan Petroleum Corporation Limited",
+        "address": "HPCL Visakh Refinery, PO Box 15, Malkapuram, VISAKHAPATNAM",
+        "type": "Oil Refinery",
+        "category": "RED",
+        "reg_date": "22-09-2022",
+        "login_id": "Hind5442256544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5860980275539,
+          17.29525394537596
+        ]
+      },
+      "properties": {
+        "name": "Deccan Fine Chemicals India Private Limited",
+        "address": "Kesavaram Village, Venkatanagaram Post, Payakaraopeta Mandal, Ankapalli Dist",
+        "type": "Pesticides (technical)",
+        "category": "RED",
+        "reg_date": "28-07-2022",
+        "login_id": "Decc5442181523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.966687864747,
+          17.503721835479094
+        ]
+      },
+      "properties": {
+        "name": "LAURUS SYNTHESIS PRIVATE LIMITED UNIT-4",
+        "address": "Plot No. 18A1, Moturupalem Village & Gurajapalem Village, Rambilli Mandal, APSEZ, Vishakhapatnam",
+        "type": "Pesticides (technical)",
+        "category": "RED",
+        "reg_date": "27-11-2021",
+        "login_id": "LAUR5441851844"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9536652980827,
+          17.518473871611732
+        ]
+      },
+      "properties": {
+        "name": "Excel Industries Ltd.",
+        "address": "0, APSEZ, Atchutapuram, Atchuthapuram",
+        "type": "Pesticides (technical)",
+        "category": "RED",
+        "reg_date": "12-02-2021",
+        "login_id": "Exce5441559636"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2500625999194,
+          17.703388187913625
+        ]
+      },
+      "properties": {
+        "name": "The Andhra Petrochemicals Limited",
+        "address": "PB NO: 1401, OPP.NAVAL DOCK YARD, Visakhapatnam",
+        "type": "Petrochemicals",
+        "category": "RED",
+        "reg_date": "26-12-2024",
+        "login_id": "The5443870682"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2400745643715,
+          17.837475488166724
+        ]
+      },
+      "properties": {
+        "name": "TIKI TAR INDUSTRIES BARODA LIMITED",
+        "address": "IDA, GURRAM PALEM, Pendurthi, Visakhapatnam, 531173",
+        "type": "Petrochemicals",
+        "category": "RED",
+        "reg_date": "24-07-2024",
+        "login_id": "TIKI5443507400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6315963932161,
+          17.023933550828296
+        ]
+      },
+      "properties": {
+        "name": "Vision Drugs Private Limited",
+        "address": "Gowripatnam Panchayath, Kondagudem, Devarapalli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "19-10-2023",
+        "login_id": "Visi5452848246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6315749355307,
+          17.023923292101063
+        ]
+      },
+      "properties": {
+        "name": "Vision Drugs Private Limited",
+        "address": "Gowripatnam Panchayath, Kondagudem, Devarapalli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "11-07-2023",
+        "login_id": "Visi5452674244"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.6223416643621,
+          18.151616778249295
+        ]
+      },
+      "properties": {
+        "name": "AUROACTIVE PHARMA PVT.LTD.",
+        "address": "Sy. No. 349, 350, 351, 352 & 353, Tondangi Mandal, East Godavari",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "10-12-2021",
+        "login_id": "AURO5451867171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0889415428744,
+          17.66363373392299
+        ]
+      },
+      "properties": {
+        "name": "Aurobindo Antibiotics Private Limited",
+        "address": "A.V.Nagaram Village, Kakinada SEZ Area, Tondangi Mandal, East Godavari",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "09-03-2021",
+        "login_id": "Auro5451586610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.36,
+          17.46
+        ]
+      },
+      "properties": {
+        "name": "Auroactive Pharma Pvt. Ltd.",
+        "address": "Sy. No. 9, Aurobindo Pharma, The Water Mark Building, Kondapur, Serilingampalli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "09-03-2021",
+        "login_id": "Auro5451586280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.8975432743166,
+          17.000854144014237
+        ]
+      },
+      "properties": {
+        "name": "MS. PORUS AGRO FOOD PRODUCTS PVT LTD., UNIT-IV",
+        "address": "Sy. No. 87,92/10, 106/1C, Akkireddygudem (V), Musunuru (M), Eluru (District)",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "11-01-2024",
+        "login_id": "MS6043036178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.28,
+          17.06
+        ]
+      },
+      "properties": {
+        "name": "Qule Pharma Pvt. Ltd.",
+        "address": "Sy.No. 349-353, A.V. Nagaram village, Kakinada SEZ area, Tondangi mandal, Kakinada",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-08-2024",
+        "login_id": "Qule6053535361"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.28,
+          17.06
+        ]
+      },
+      "properties": {
+        "name": "MS QULE PHARMA PRIVATE LIMITED",
+        "address": "A.V. Nagaram village, Kakinada SEZ area, Tondangi mandal, Kakinada",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-01-2024",
+        "login_id": "MSQ6053014922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2292553346682,
+          16.998897854237015
+        ]
+      },
+      "properties": {
+        "name": "Tyche Industries Limited",
+        "address": "D.No. 6/223, Sarpavaram Village, Kakinada Rural Mandal, East Godavari",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-03-2023",
+        "login_id": "Tych6052503202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4177496354948,
+          17.18776499301103
+        ]
+      },
+      "properties": {
+        "name": "M/S LYFIUS PHARMA PRIVATE LTD (LPPL)",
+        "address": "Sy.No.s 350-382, A.V. Nagaram village, Kakinada SEZ area, Tondangi mandal, Kakinada",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "03-12-2021",
+        "login_id": "MS5451858290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3486568505086,
+          16.383863016387803
+        ]
+      },
+      "properties": {
+        "name": "THE ANDHRA SUGARS LIMITED",
+        "address": "37-10-364, VENKATARAYAPURAM, TANUKU",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "27-04-2023",
+        "login_id": "THE5462566465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.5,
+          16.82
+        ]
+      },
+      "properties": {
+        "name": "Plutus Techlabs Private Limited",
+        "address": "Sy No 76 P and 77 P, Pydiparru Village",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-03-2023",
+        "login_id": "Plut5462503129"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.591671493166,
+          17.15853653179476
+        ]
+      },
+      "properties": {
+        "name": "TAGOOR CHEMICALS PVT LTD",
+        "address": "Survey No. 32, Tupakulagudem Village, Tallapudi Mandal, West Godavari",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "30-04-2021",
+        "login_id": "TAGO5461627574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4738468220016,
+          17.93604739320939
+        ]
+      },
+      "properties": {
+        "name": "MS. DIVIS LABORATORIES LIMITED, UNIT-2",
+        "address": "Chippada Village, Bheemunipatnam, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "24-06-2025",
+        "login_id": "MS5444318841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4738414574741,
+          17.936843570481937
+        ]
+      },
+      "properties": {
+        "name": "DIVIS LABORATORIES LIMITED, UNIT-II",
+        "address": "Chippada Village, Bheemunipatnam Mandal, Visakhapatnam District 531162",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "22-07-2024",
+        "login_id": "DIVI5443499590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9548047355222,
+          17.514210524012054
+        ]
+      },
+      "properties": {
+        "name": "Kreative Actives Private Limited",
+        "address": "Plot No. 15B6, APSEZ, Krishnampalem, Rambilli, Anakapalli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "01-11-2023",
+        "login_id": "Krea5442874023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.956977324633,
+          17.502750913645375
+        ]
+      },
+      "properties": {
+        "name": "Valens Molecules Private Limited",
+        "address": "Plot No 24 C Atchuthapuram APSEZ, Lalamkoduru, Rambilli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "22-09-2023",
+        "login_id": "Vale5442792783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0869712187785,
+          17.657190547701
+        ]
+      },
+      "properties": {
+        "name": "AZICO PHARMACEUTICALS PVT LTD",
+        "address": "Plot No 40/A, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "11-04-2023",
+        "login_id": "AZIC5442538764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0817003573216,
+          17.67463135230238
+        ]
+      },
+      "properties": {
+        "name": "Biocon Limited",
+        "address": "Plot No. 2, Road No: 21, J N Pharma City, Parawada, Visakhapatnam-531019",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-04-2023",
+        "login_id": "Bioc5442534370"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1704934354947,
+          17.722060192481578
+        ]
+      },
+      "properties": {
+        "name": "DR.REDDYS LABORATORIES LIMITED FTO-9",
+        "address": "FTO9- Duvvada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-04-2023",
+        "login_id": "DRR5442534024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1704934354947,
+          17.722060192481578
+        ]
+      },
+      "properties": {
+        "name": "DR.REDDYS LABORATORIES LIMITED FTO-9",
+        "address": "FTO9- Duvvada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-04-2023",
+        "login_id": "DRR5442534021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1704934354947,
+          17.722060192481578
+        ]
+      },
+      "properties": {
+        "name": "DR.REDDYS LABORATORIES LIMITED FTO-9",
+        "address": "FTO9- Duvvada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-04-2023",
+        "login_id": "DRR5442534019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0770290647193,
+          17.65958565479267
+        ]
+      },
+      "properties": {
+        "name": "KRS PHARMACEUTICALS PRIVATE LIMITED UNIT-II",
+        "address": "J N Pharmacity, Thadi, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "05-04-2023",
+        "login_id": "KRS5442529597"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0821577220389,
+          17.67279922751194
+        ]
+      },
+      "properties": {
+        "name": "SVR Drugs Pvt. Ltd.",
+        "address": "J N Pharmacity, Thadi, Parawada, Anakapalli District",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "01-02-2023",
+        "login_id": "SVR5442440054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.6996714066797,
+          17.3789127596213
+        ]
+      },
+      "properties": {
+        "name": "HETERO INFRASTRUCTURE SEZ LTD",
+        "address": "N.Narasapiuram (V), Nakkapalli (M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "12-01-2023",
+        "login_id": "HETE5442420117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1031687261869,
+          17.66036827082422
+        ]
+      },
+      "properties": {
+        "name": "Ajinomoto Bio-Pharma Services India Pvt Ltd",
+        "address": "121 Part 122, Visakha Pharmacity India Ltd SEZ, Lankelapalem, Parawada",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "20-12-2022",
+        "login_id": "Ajin5442391508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9663768919031,
+          17.503886821711674
+        ]
+      },
+      "properties": {
+        "name": "LAURUS LABS LIMITED UNIT4",
+        "address": "unit 4, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-12-2022",
+        "login_id": "LAUR5442390481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9666689026867,
+          17.503892406028417
+        ]
+      },
+      "properties": {
+        "name": "LAURUS LABS LIMITED UNIT4",
+        "address": "unit 4, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-12-2022",
+        "login_id": "LAUR5442390474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.076773122032,
+          17.657501614173135
+        ]
+      },
+      "properties": {
+        "name": "Alkali Metals Limited",
+        "address": "J N Pharmacity, Thanam, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-12-2022",
+        "login_id": "Alka5442354962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1007421355226,
+          17.671139842326152
+        ]
+      },
+      "properties": {
+        "name": "ALIVIRA ANIMAL HEALTH LIMITED",
+        "address": "PLOT No 104 to 109, SEZ, JNPC, PARAWADA, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "24-11-2022",
+        "login_id": "ALIV5442338461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9677807440033,
+          17.505493970917428
+        ]
+      },
+      "properties": {
+        "name": "LAURUS LABS LIMITED UNIT - 6",
+        "address": "Plot No. 22D & 22E, Atchuthapuram APSEZ, Gurajapalem (V), Rambilli (M), Anakapalli",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "10-10-2022",
+        "login_id": "LAUR5442278403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9673408612181,
+          17.506824121264746
+        ]
+      },
+      "properties": {
+        "name": "Laurus Labs Limited UNIT - 6",
+        "address": "Plot No. 22D & 22E, Atchuthapuram APSEZ, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "10-10-2022",
+        "login_id": "Laur5442278133"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0758311066891,
+          17.654772294051234
+        ]
+      },
+      "properties": {
+        "name": "Verdant Life Sciences Pvt. Ltd.",
+        "address": "J N Pharmacity, Thanam, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "01-10-2022",
+        "login_id": "Verd5442271591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9552890066981,
+          17.49740888091052
+        ]
+      },
+      "properties": {
+        "name": "Ocimum Labs Private Limited",
+        "address": "Industrial Park, APIIC- Denotified area, Atchutapuram, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "06-09-2022",
+        "login_id": "Ocim5442234766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0719166726642,
+          17.652216659255764
+        ]
+      },
+      "properties": {
+        "name": "Laurus Synthesis Private Limited Unit-1",
+        "address": "Plot No. 74B, Jawaharlal Nehru Pharma City, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-08-2022",
+        "login_id": "Laur5442207126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.092827113953,
+          17.671573988033682
+        ]
+      },
+      "properties": {
+        "name": "Optimus Drugs Private Limited Unit V",
+        "address": "Plot No. 16C, Ramky Pharmacity (India) Limited (RPCIL), Thadi Village, Parawada Mandal, Vishakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "13-08-2022",
+        "login_id": "Opti5442203859"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0813175355358,
+          17.67152424181204
+        ]
+      },
+      "properties": {
+        "name": "SPAR PHARMA LLP",
+        "address": "JN Pharmacity, Thadi, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-08-2022",
+        "login_id": "SPAR5442189437"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.7269282817452,
+          17.435866938162512
+        ]
+      },
+      "properties": {
+        "name": "HONOUR LAB LIMITED. UNIT III",
+        "address": "PLOT NO:4, HETERO INFRASTRUCTURE SEZ LTD, Nakkapalle, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "28-07-2022",
+        "login_id": "HONO5442181325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9561956716663,
+          17.516614993409334
+        ]
+      },
+      "properties": {
+        "name": "Assurgen Pharma Pvt. Ltd.",
+        "address": "APSEZ- De-notified area, Lalamkoduru, Rambilli, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "23-07-2022",
+        "login_id": "Assu5442173534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9680269643556,
+          17.511726063979054
+        ]
+      },
+      "properties": {
+        "name": "ATCHUTA LABORATORIES PVT.LTD",
+        "address": "Plot No 4I/B, APSEZ, Denotified area, Atchutapuram, 531011, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-07-2022",
+        "login_id": "ATCH5442168533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9733595796865,
+          17.520077385253963
+        ]
+      },
+      "properties": {
+        "name": "SOLARA ACTIVE PHARMA SCIENCES LTD",
+        "address": "PLOTNO 3B 3C 3D 2P & 2A1, ATCHUTAPURAM, RAMBILLI, VISAKHAPATANAM",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "16-07-2022",
+        "login_id": "SOLA5442161367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9537996676125,
+          17.510630281352327
+        ]
+      },
+      "properties": {
+        "name": "Vasudha Pharma Chem Ltd. Unit-V",
+        "address": "Plot No. 24,24A & 24B, AP-SEZ De-Notified Area, Lalam Koduru (V), Rambilli (M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "30-06-2022",
+        "login_id": "Vasu5442139787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0811909345814,
+          17.671360908086342
+        ]
+      },
+      "properties": {
+        "name": "RAKSHIT DRUGS PVT LTD unit 3",
+        "address": "PLOT NO 4, THANAM, PARAWADA, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-06-2022",
+        "login_id": "RAKS5442125792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0913288904243,
+          17.6593449349544
+        ]
+      },
+      "properties": {
+        "name": "Laurus Labs Limited Unit 1",
+        "address": "Plot No.21, JN PHARMA CITY, Parwada, VISAKAPATNAM",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "03-06-2022",
+        "login_id": "Laur5442106514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9786257358331,
+          17.57140842689336
+        ]
+      },
+      "properties": {
+        "name": "Ms. Porus Laboratories Private Limited Unit-VI",
+        "address": "Plot No. 2A, 2B & 2C, APIIC, APSEZ, Moturupalem Village, Atchutapuram, Rambilli Mandal, Anakapalle",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "27-05-2022",
+        "login_id": "Ms5442096465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.075265364354,
+          17.652210262871783
+        ]
+      },
+      "properties": {
+        "name": "OPTIMUS DRUGS PVT.LTD UNIT-II",
+        "address": "Plot No.76 & 76/A, JN Pharmacity, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-05-2022",
+        "login_id": "OPTI5442086276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0858740201577,
+          17.656882268134634
+        ]
+      },
+      "properties": {
+        "name": "ALITHIA PHARMACEUTICALS PVT LTD",
+        "address": "Plot No. 31B, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-05-2022",
+        "login_id": "ALIT5442080488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4457654913569,
+          17.443887250418832
+        ]
+      },
+      "properties": {
+        "name": "AZICO PHARMACEUTICALS PVT LTD",
+        "address": "SRT, SR NAGAR, Sanjeev Reddy Nagar, SR NAGAR, Hyderabad",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-05-2022",
+        "login_id": "AZIC5442079950"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.086375134121,
+          17.65579298481713
+        ]
+      },
+      "properties": {
+        "name": "SYNAC PHARMACEUTICALS PRIVATE LIMITED",
+        "address": "Plot no. 31D, Jawaharlal Nehru Pharma City, Thanam Village Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "14-05-2022",
+        "login_id": "SYNA5442077897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0917957067218,
+          17.641646962454182
+        ]
+      },
+      "properties": {
+        "name": "MYLAN LABORATORIES LIMITED UNIT-9",
+        "address": "Plot. No.5, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "13-05-2022",
+        "login_id": "MYLA5442076411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0691065067002,
+          17.656620062134213
+        ]
+      },
+      "properties": {
+        "name": "Ms. Metrochem API Pvt. Ltd.",
+        "address": "Plot No. 60 B, 40 B & 34 B, J.N. Pharma City, Parawada Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "07-05-2022",
+        "login_id": "Ms5442067991"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0700720163976,
+          17.895066007557
+        ]
+      },
+      "properties": {
+        "name": "HY-GRO CHEMICALS PHARMATEK PRIVATE LIMITED",
+        "address": "PLOT NO 51 A 51 B, Road no 1, JawaharlalnehruPharmacity, PARAWADA, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "01-05-2022",
+        "login_id": "HY-G5442059978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0990044932072,
+          17.660474687255274
+        ]
+      },
+      "properties": {
+        "name": "Eisai Pharmaceuticals India Pvt. Ltd.",
+        "address": "Plot No.96 to 98,124, Ramky Pharmacity-SEZ, Visakhapatnam, Parawada",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "27-04-2022",
+        "login_id": "Eisa5442053002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0732392932127,
+          17.65934158170087
+        ]
+      },
+      "properties": {
+        "name": "Vasudha Pharma Chem Ltd. Unit-III",
+        "address": "Plot No. 23 and 24, J.N. Pharmacity, Thanam Village, Parawada Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "26-04-2022",
+        "login_id": "Vasu5442051899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0770319366083,
+          17.67081171473156
+        ]
+      },
+      "properties": {
+        "name": "M/S. VANDANA LIFE SCIENCES PVT. LTD.",
+        "address": "Plot.No.06, Road no.:12, Thadi Village, Parawada (Mandal), JN Pharma City, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "19-04-2022",
+        "login_id": "MS5442040835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0925195760134,
+          17.636269533406974
+        ]
+      },
+      "properties": {
+        "name": "MYLAN LABORATORIES LIMITED UNIT-10",
+        "address": "SEZ, Plot No.86, JNPC, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "06-04-2022",
+        "login_id": "MYLA5442021773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9542984949072,
+          17.713091865801577
+        ]
+      },
+      "properties": {
+        "name": "Vasista Pharma Chem Pvt. Ltd.",
+        "address": "PLOT NO 27B1 27B2 27B13 AND 27B14, DENOTIFIED AREA, APSEZ, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "06-04-2022",
+        "login_id": "Vasi5442021492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1031133014098,
+          17.659035201438737
+        ]
+      },
+      "properties": {
+        "name": "Ajinomoto Bio-Pharma Services India Private Limited",
+        "address": "121 part 122, Ramky Pharmacity India Ltd SEZ, Lankelapalem, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "05-04-2022",
+        "login_id": "Ajin5442020328"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.09739460503761,
+          17.667510365430246
+        ]
+      },
+      "properties": {
+        "name": "LAURUS LABS LIMITED UNIT-5",
+        "address": "Plot No.102 and 103, Ramky SEZ Ltd, Lemarthy Village, JN Pharma city, Parawada Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "25-03-2022",
+        "login_id": "LAUR5442005506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1,
+          17.5
+        ]
+      },
+      "properties": {
+        "name": "BSN Life Sciences Pvt. Ltd.",
+        "address": "Plot No.162, Industrial Park, Edulapaka Bonagi, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-03-2022",
+        "login_id": "BSN5441970962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0926564282459,
+          17.662585850442905
+        ]
+      },
+      "properties": {
+        "name": "Laurus Labs Limited Unit - 3",
+        "address": "Plot No 18, JN Pharma City, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "19-02-2022",
+        "login_id": "Laur5441957159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.071382042263,
+          17.6570368445352
+        ]
+      },
+      "properties": {
+        "name": "Silicon Life Sciences Private Limited",
+        "address": "Plot No.41, JN Pharmacity, Thanam(V), Parawada(M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "17-02-2022",
+        "login_id": "Sili5441954165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9603784999625,
+          17.497068713766446
+        ]
+      },
+      "properties": {
+        "name": "SYNAPTICS LABS PRIVATE LIMITED UNIT II",
+        "address": "Plot No. 15B3, APSEZ Denotified Area, Atchutapuram, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-02-2022",
+        "login_id": "SYNA5441935386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9694934999634,
+          17.51194853210098
+        ]
+      },
+      "properties": {
+        "name": "RUI Laboratories Pvt. Ltd.",
+        "address": "APSEZ- De-notified area, Lalamkoduru, Rambilli, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "01-02-2022",
+        "login_id": "RUI5441933954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0816737710903,
+          17.651388092988732
+        ]
+      },
+      "properties": {
+        "name": "Ms. Raks Pharma Pvt. Ltd.",
+        "address": "Plot No. 68, J.N. Pharmacity, Parwada Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "25-01-2022",
+        "login_id": "Ms5441924672"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0708848150035,
+          17.659367662604993
+        ]
+      },
+      "properties": {
+        "name": "Sionc Pharmaceuticals Pvt. Ltd. Unit-I",
+        "address": "J N Pharmacity, Thanam, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "24-01-2022",
+        "login_id": "Sion5441922831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1,
+          17.5
+        ]
+      },
+      "properties": {
+        "name": "Ms. Porus Laboratories Pvt. Ltd. Unit-V",
+        "address": "Plot No. 64, JNPC, Parawada Mandal, Vishakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "12-01-2022",
+        "login_id": "Ms5441907607"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0816788998304,
+          17.673997562886296
+        ]
+      },
+      "properties": {
+        "name": "BIOCON LIMITED SEZ CO-DEVELOPER",
+        "address": "Plot . 95, SEZ, JNPC, Paravada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "05-01-2022",
+        "login_id": "BIOC5441899354"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0700607072664,
+          17.658322451151225
+        ]
+      },
+      "properties": {
+        "name": "Ms. Azico Biophore India Pvt. Ltd",
+        "address": "JNPC PARWADA, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "23-11-2021",
+        "login_id": "Ms5441846310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.077451357618,
+          17.657538490748717
+        ]
+      },
+      "properties": {
+        "name": "M/S VIYASH LIFE SCIENCES PRIVATE LIMITED",
+        "address": "Plot.No.28, JNPC, Thanam Village, Parawada Manadal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "21-10-2021",
+        "login_id": "MS5441808609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0808596769846,
+          17.878128204834372
+        ]
+      },
+      "properties": {
+        "name": "MS SUVEN PHARMACEUTICALS LIMITED",
+        "address": "Plot NO. 65, 66 & 67, J. N. Pharma city, Parawada, Vishakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "21-10-2021",
+        "login_id": "MSS5441808297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.13,
+          17.43
+        ]
+      },
+      "properties": {
+        "name": "REACTIS PHARMACEUTICALS PRIVATE LIMITED",
+        "address": "Plot No. 15B7, APSEZ, Atchutapuram, Lalamkoduru Village, Rambilli Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "31-08-2021",
+        "login_id": "REAC5441741952"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0897069134327,
+          17.666167111793474
+        ]
+      },
+      "properties": {
+        "name": "Ms. Devi Pharmatech Private Limited",
+        "address": "Plot NO. 12 & 15, Industrial Park, Phase III, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "19-08-2021",
+        "login_id": "Ms5441724583"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.955798842256,
+          17.513833292974574
+        ]
+      },
+      "properties": {
+        "name": "GRACE SOLVENTS",
+        "address": "De Notified area APSEZ, Atchutapuram, Visakhapatnam",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "05-08-2021",
+        "login_id": "GRAC5441708808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0868010422659,
+          17.654445223791743
+        ]
+      },
+      "properties": {
+        "name": "Srikar Laboratories Private Limited",
+        "address": "J N Pharmacity, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "02-08-2021",
+        "login_id": "Srik5441703930"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1680437710961,
+          17.719153756868828
+        ]
+      },
+      "properties": {
+        "name": "Lee Pharma Limited",
+        "address": "De-Notified area of APSEZ, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "09-06-2021",
+        "login_id": "Lee5441652430"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9574495576309,
+          17.502712146119382
+        ]
+      },
+      "properties": {
+        "name": "VINTA LABS PRIVATE LIMITED",
+        "address": "Plot No: 30 B, APSEZ, Atchutapuram, Lalamkoduru Village, Rambilli Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "07-06-2021",
+        "login_id": "VINT5441651153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0710856379515,
+          17.657256260355915
+        ]
+      },
+      "properties": {
+        "name": "Ms. Sri Sai Chandana API Pvt. Ltd.",
+        "address": "PLOT NO 52, JN PHARMA CITY, PARAWADA, VISAKHAPATNAM DISTRICT",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "05-06-2021",
+        "login_id": "Ms5441650476"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0918460046841,
+          17.921724911360112
+        ]
+      },
+      "properties": {
+        "name": "SUVEN PHARMACEUTICALS LIMITED",
+        "address": "Plot NO. 65, 66 & 67, J. N. Pharma city, Parawada, Vishakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "19-05-2021",
+        "login_id": "SUVE5441640541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.13,
+          17.43
+        ]
+      },
+      "properties": {
+        "name": "V V LABS",
+        "address": "Plot no: 30B1, APSEZ \u2013 Denotified area, Lalamkoduru (V), Rambilli (M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "15-05-2021",
+        "login_id": "VV5441636322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0989342086377,
+          17.660866830431008
+        ]
+      },
+      "properties": {
+        "name": "Ms. Eisai Pharmaceuticals India Pvt.Ltd.",
+        "address": "Plot No.96 to 98,124, Ramky Pharmacity-SEZ, Visakhapatnam, Parawada",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "14-05-2021",
+        "login_id": "Ms5441636099"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0774191711286,
+          17.657569160829965
+        ]
+      },
+      "properties": {
+        "name": "Viyash Life Sciences Private Limited",
+        "address": "Plot No. 28, JNPC, Parawada, Visakhapatnam Dist, Andhra Pradesh",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "12-05-2021",
+        "login_id": "Viya5441634582"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3503213999609,
+          17.46227792561971
+        ]
+      },
+      "properties": {
+        "name": "Granules India Limited Unit V",
+        "address": "2nd Floor, 3rd Block, My home hub, High tech city, Madhapur, Hyderabad",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "10-05-2021",
+        "login_id": "Gran5441633382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0701692999488,
+          17.654694817664573
+        ]
+      },
+      "properties": {
+        "name": "Sai Sreyas Pharmaceutical Pvt. Ltd.",
+        "address": "Plot No: 61 A, Road No.2, JN Pharmacity, Thanam Village, Parawada Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "26-04-2021",
+        "login_id": "Sai5441623251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1619236200279,
+          17.718817696409324
+        ]
+      },
+      "properties": {
+        "name": "Ms. Gland Pharma Ltd.",
+        "address": "Plot No. 49 and 50, JN Pharmacity, Parawada, Visakhapatnam",
+        "type": "Pharmaceuticals (excl. formulation)",
+        "category": "RED",
+        "reg_date": "02-04-2021",
+        "login_id": "Ms5441605851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9563726966919,
+          17.49873171892
+        ]
+      },
+      "properties": {
+        "name": "AVERX DRUGS PRIVATE LIMITED (CFO CHANGE OF PRODUCT MIX)",
+        "address": "Plot No.27A 31A & 27A 32, APSEZ De-Notified Area, Lalamkoduru Village, Rambilli Mandal, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "04-03-2021",
+        "login_id": "Aver5441581064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0781383734338,
+          17.65036470038834
+        ]
+      },
+      "properties": {
+        "name": "SIONC PHARMACEUTICALS PVT. LTD. UNIT-II",
+        "address": "J N Pharmacity, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "20-02-2021",
+        "login_id": "SION5441567772"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0675410999543,
+          17.655298916920916
+        ]
+      },
+      "properties": {
+        "name": "SAINOR LIFE SCIENCES PRIVATE LIMITED",
+        "address": "Jawaharlal Nehru Pharma City, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "18-02-2021",
+        "login_id": "SAIN5441565295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.13,
+          17.43
+        ]
+      },
+      "properties": {
+        "name": "Amara Life Sciences Private Limited",
+        "address": "Plot No.5B/1 De-notified Area, APSEZ Atchutapuram, Rambilli(M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "15-02-2021",
+        "login_id": "Amar5441561323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9733661287708,
+          17.51173569046498
+        ]
+      },
+      "properties": {
+        "name": "Siflon Drugs Unit-II",
+        "address": "De-notified Area of APSEZ, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "15-02-2021",
+        "login_id": "Sifl5441561177"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9563647864612,
+          17.498709247005888
+        ]
+      },
+      "properties": {
+        "name": "AVERX DRUGS PRIVETE LIMITED",
+        "address": "Plot No.27A 31A & 27A 32, APSEZ, De-Notified Area, Lalamkoduru (V), Rambilli (M), Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "08-02-2021",
+        "login_id": "AVER5441554061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0812585269292,
+          17.67150379666326
+        ]
+      },
+      "properties": {
+        "name": "Spar Pharma LLP",
+        "address": "J N Pharmacity, Visakhapatnam",
+        "type": "Pharmaceuticals",
+        "category": "RED",
+        "reg_date": "05-01-2021",
+        "login_id": "Spar5441520454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      },
+      "properties": {
+        "name": "R N Papers and Boards",
+        "address": "4321, Girinagar (Bangalore), BANGALORE, 560085",
+        "type": "Pulp & Paper (waste paper)",
+        "category": "RED",
+        "reg_date": "03-06-2025",
+        "login_id": "RN5454272454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7750730287795,
+          17.024717549848287
+        ]
+      },
+      "properties": {
+        "name": "Andhra Paper Limited Rajamahendravaram",
+        "address": "Rajahmundry (M), Rajahmundry (M), East Godavari",
+        "type": "Pulp & Paper (Large-Agro)",
+        "category": "RED",
+        "reg_date": "04-03-2025",
+        "login_id": "Andh5454043751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7750622999285,
+          17.0246662564246
+        ]
+      },
+      "properties": {
+        "name": "ANDHRA PAPER LIMITED",
+        "address": "Sriramnagar Rajahmundry, Rajahmundry, East Godavari",
+        "type": "Pulp & Paper (Large-Agro)",
+        "category": "RED",
+        "reg_date": "21-10-2024",
+        "login_id": "ANDH5453702015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7750622999285,
+          17.0246662564246
+        ]
+      },
+      "properties": {
+        "name": "Andhra Paper Limited Unit Rajahmundry",
+        "address": "Sri Ram Nagar, Rajahmundry, Rajahmundry Urban",
+        "type": "Pulp & Paper (Large-Agro)",
+        "category": "RED",
+        "reg_date": "22-02-2024",
+        "login_id": "Andh5453129322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8624834395816,
+          16.931300751616128
+        ]
+      },
+      "properties": {
+        "name": "SRI RAMADAS PAPER BOARDS PRIVATE LIMITED (UNIT-I) (AFTER EXPANSION)",
+        "address": "R.Sy.No.65/3, Jegurupadu Village, Kadiyam Mandal, East Godavari",
+        "type": "Pulp & Paper (waste paper)",
+        "category": "RED",
+        "reg_date": "09-09-2022",
+        "login_id": "SRI5452238680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7750193846083,
+          17.02471754984863
+        ]
+      },
+      "properties": {
+        "name": "Andhra Paper Limited",
+        "address": "Sreeram Nagar, Rajahmundry, East Godavari",
+        "type": "Pulp & Paper (Large-Agro)",
+        "category": "RED",
+        "reg_date": "04-02-2022",
+        "login_id": "Andh5451939275"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2713040287837,
+          16.998686902885897
+        ]
+      },
+      "properties": {
+        "name": "Parry Sugars Refinery India Private Limited",
+        "address": "Vakalapudi Village, Kakinada, Andhra Pradesh, 533003",
+        "type": "Sugar (excluding Khandsari)",
+        "category": "RED",
+        "reg_date": "17-10-2023",
+        "login_id": "Parr6052841658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6242982586789,
+          17.318250840509364
+        ]
+      },
+      "properties": {
+        "name": "THE ANDHRA SUGARS LIMITED Power Division Saggonda E.G.Dt",
+        "address": "The Andhra Sugars, Power Division, Saggonda, Gopalapuram Mandal",
+        "type": "Thermal Power Plants",
+        "category": "RED",
+        "reg_date": "21-04-2023",
+        "login_id": "THE5452557267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3679456422672,
+          17.844687577560034
+        ]
+      },
+      "properties": {
+        "name": "Jindal Urban Waste Management Visakhapatnam Limited",
+        "address": "410, 415, GVMC Dump Yard, Kapuluppada, Bheemunipatnam, Visakhapatnam",
+        "type": "Thermal Power Plants",
+        "category": "RED",
+        "reg_date": "13-05-2023",
+        "login_id": "Jind5442595951"
+      }
+    }
+  ]
+}

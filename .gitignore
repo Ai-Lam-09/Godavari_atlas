@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output — regenerate with `npm run build`
+dist/
+.vite/
+
+# Local tool state. settings.local.json holds per-machine tool permissions and
+# should never be shared.
+.claude/settings.local.json
+
+# Files removed as unreferenced during the cleanup pass. Local recovery
+# scaffolding from before this project had version control; see .attic/README.md
+# if the folder is present on your machine.
+.attic/
+
+# Captured build logs
+build_output*.txt
+
+# Environment and secrets
+.env
+.env.*
+*.local
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini

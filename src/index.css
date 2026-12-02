@@ -1,0 +1,413 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Structural rules stay subdued on the dark dashboard even where older
+   components use the text-color utility as a border token. */
+.border-ink { border-color: var(--rule) !important; }
+
+/* Godavari Atlas — dark environmental intelligence dashboard */
+
+@layer base {
+    /* ── COLOUR ───────────────────────────────────────────────────────────
+       These custom properties MIRROR `src/theme/palette.js`, which is the
+       single source of truth. `tailwind.config.js` imports that module, so the
+       `cat-*`, `sheet-*`, `ink-*`, `plate-*` and `accent-*` utilities are
+       generated from it. This block exists only because a stylesheet cannot
+       import JavaScript.
+
+       Change a value in palette.js, then change it here. Nowhere else — no
+       component should carry a hex literal.
+       ──────────────────────────────────────────────────────────────────── */
+    :root {
+        /* Dashboard surfaces */
+        --sheet:      #071426;
+        --sheet-sunk: #0A1B32;
+        --sheet-rise: #102541;
+        --rule:       #1A3151;
+        --rule-2:     #284365;
+
+        /* Text */
+        --ink:        #F3F7FF;
+        --ink-body:   #C7D5E8;
+        --ink-muted:  #91A8C5;
+        --ink-faint:  #6C84A3;
+
+        /* Plate */
+        --plate:      #06101F;
+        --plate-rise: #0B1B31;
+        --plate-rule: #1C3556;
+        --plate-ink:  #EAF3FF;
+        --plate-muted:#91A8C5;
+
+        /* Dashboard accent */
+        --accent:      #1677FF;
+        --accent-hover:#3C91FF;
+        --accent-tint: #102D54;
+        --water:       #27C7E8;
+
+        /* CPCB category encoding */
+        --cat-red:    #FF626B;
+        --cat-orange: #FFAE57;
+        --cat-green:  #35D39A;
+        --cat-blue:   #55A6FF;
+        --cat-white:  #B7C6D8;
+    }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+        /* Flat and matte. The ambient blue glow that used to sit here read as
+           generic product chrome and competed with the CPCB register, which is
+           the only thing on screen allowed to be saturated. */
+        background: var(--sheet);
+        color: var(--ink-body);
+        font-family: 'Instrument Sans', 'Noto Sans Devanagari', 'Noto Sans Telugu', ui-sans-serif, system-ui, sans-serif;
+        font-size: 15px;
+        line-height: 1.62;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    h1, h2, h3, h4 {
+        font-family: 'Instrument Sans', 'Noto Sans Devanagari', 'Noto Sans Telugu', ui-sans-serif, system-ui, sans-serif;
+        color: var(--ink);
+        font-weight: 600;
+        text-wrap: balance;
+    }
+
+    /* Keep data figures aligned for scanning and comparison */
+    .num, table td, table th { font-variant-numeric: tabular-nums; }
+
+    :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+
+    ::selection { background: var(--accent-tint); color: var(--ink); }
+
+    ::-webkit-scrollbar       { width: 11px; height: 11px; }
+    ::-webkit-scrollbar-track { background: var(--sheet-sunk); }
+    ::-webkit-scrollbar-thumb {
+        background: var(--rule-2);
+        border: 3px solid var(--sheet-sunk);
+        border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--ink-faint); }
+}
+
+/* Keep interface transitions quick and respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+    }
+}
+
+@layer components {
+
+    /* Shared elevated dashboard panel */
+    .neatline {
+        position: relative;
+        background: var(--sheet-rise);
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+        box-shadow: 0 1px 2px rgba(0,0,0,.18);
+    }
+    /* Recessed variant for inner wells */
+    .well {
+        background: var(--sheet-sunk);
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+    }
+
+    /* Dark map and geospatial surface */
+    .plate-frame {
+        position: relative;
+        background: var(--plate);
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+        box-shadow: inset 0 0 0 1px rgba(255,255,255,.03);
+    }
+
+    /* Compact metadata row */
+    .marginalia {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 22px;
+        border-bottom: 1px solid var(--rule);
+        padding: 7px 0;
+        font-family: inherit;
+        font-size: 13px;
+        letter-spacing: .04em;
+        color: var(--ink-muted);
+    }
+    .marginalia b {
+        font-weight: 500;
+        color: var(--ink);
+    }
+
+/* ── LABEL ────────────────────────────────────────────────────────────────
+       Sentence case, interface font, medium weight. Quiet enough to sit above a
+       heading without competing with it, and legible at a glance.
+
+       `.tick` is kept as the historical name so call sites don't churn; `.label`
+       is the name to use from here. */
+    .tick, .label {
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: -0.003em;
+        text-transform: none;
+        color: var(--ink-muted);
+    }
+    .tick-accent, .label-accent { color: var(--accent-hover); }
+
+    /* ── RULER — graduated edge, used under section headings ──────────── */
+    .ruler {
+        height: 7px;
+        border-top: 1px solid var(--rule-2);
+        background-image: repeating-linear-gradient(
+            to right,
+            var(--rule-2) 0 1px,
+            transparent 1px 12px
+        );
+        background-size: 100% 4px;
+        background-repeat: no-repeat;
+    }
+
+    /* ── CPCB CHIP — colour AND hatch, so it survives greyscale print ─── */
+    .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 3px 9px 3px 7px;
+        border: 1px solid currentColor;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 1.4;
+        white-space: nowrap;
+        background: var(--sheet-rise);
+        border-radius: 999px;
+    }
+    .chip-mark {
+        width: 10px;
+        height: 10px;
+        flex: none;
+        border: 1px solid currentColor;
+        border-radius: 3px;
+        background-color: transparent;
+    }
+    /* Hatches double the encoding: red is densest, white is blank. */
+    .hatch-red    { background-image: repeating-linear-gradient(45deg,  currentColor 0 1.5px, transparent 1.5px 3px); }
+    .hatch-orange { background-image: repeating-linear-gradient(45deg,  currentColor 0 1px,   transparent 1px 4px); }
+    .hatch-green  { background-image: repeating-linear-gradient(-45deg, currentColor 0 1px,   transparent 1px 5px); }
+    .hatch-blue   { background-image: repeating-linear-gradient(0deg,   currentColor 0 1px,   transparent 1px 4px); }
+    .hatch-white  { background-image: none; }
+
+    /* ── LEDGER — the registry reads as a ruled register, not a card ──── */
+    .ledger { width: 100%; border-collapse: collapse; }
+    .ledger thead th {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background: var(--sheet-sunk);
+        border-bottom: 1px solid var(--rule-2);
+        border-top: 1px solid var(--rule-2);
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: -0.002em;
+        text-transform: none;
+        color: var(--ink-muted);
+        text-align: left;
+        padding: 11px 14px;
+        white-space: nowrap;
+    }
+    .ledger tbody tr { border-bottom: 1px solid var(--rule); }
+    .ledger tbody tr:hover { background: var(--sheet-raised); }
+    .ledger td { padding: 11px 14px; vertical-align: top; }
+
+    /* ── FIGURE — large tabular numeral with unit and source beneath ──── */
+    .figure-value {
+        font-family: inherit;
+        font-variant-numeric: tabular-nums;
+        font-size: 30px;
+        line-height: 1.05;
+        letter-spacing: -0.022em;
+        color: var(--ink);
+        font-weight: 600;
+    }
+    .figure-label {
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: -0.003em;
+        text-transform: none;
+        color: var(--ink-muted);
+    }
+
+    /* ── SKELETON ─────────────────────────────────────────────────────── */
+    .skeleton {
+        background: var(--sheet-sunk);
+        border: 1px solid var(--rule);
+    }
+
+    /* Shared scientific UI primitives. Keep these deliberately quiet: the
+       CPCB register owns categorical color; chrome uses ink and accent only. */
+    .page-heading {
+        display: flex;
+        flex-direction: column;
+        gap: .55rem;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 1.35rem;
+    }
+    .page-heading h1 {
+        font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+        line-height: 1.1;
+        letter-spacing: -.035em;
+    }
+    .page-heading > p:last-child { max-width: 68ch; color: var(--ink-body); }
+    .section-rule { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+    .panel-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: .7rem;
+        margin-bottom: 1.1rem;
+    }
+    .paper-panel {
+        background: var(--sheet-rise);
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+        box-shadow: 0 1px 2px rgba(0,0,0,.18);
+    }
+    .neatline, .paper-panel { transition: border-color 140ms ease, background-color 140ms ease; }
+    .plate-popup {
+        background: var(--plate-rise);
+        color: var(--plate-ink);
+        border: 1px solid var(--plate-rule);
+        border-radius: 10px;
+        padding: .65rem .75rem;
+        font-family: inherit;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    .control-field {
+        min-height: 42px;
+        background: var(--sheet-rise);
+        border: 1px solid var(--rule-2);
+        color: var(--ink);
+        border-radius: 10px;
+    }
+    .control-field::placeholder { color: var(--ink-muted); opacity: 1; }
+    .control-field:hover { border-color: var(--ink); }
+    .control-field:focus-visible { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+    .quiet-button {
+        border: 1px solid var(--rule-2);
+        color: var(--ink-body);
+        background: transparent;
+        transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+    .quiet-button:hover { border-color: var(--ink); color: var(--ink); background: var(--accent-tint); }
+    .primary-button {
+        border: 1px solid var(--accent);
+        color: #fff;
+        background: var(--accent);
+        transition: background-color 120ms ease, border-color 120ms ease;
+    }
+    .primary-button:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+    .data-stamp {
+        display: inline-flex;
+        align-items: center;
+        gap: .45rem;
+        border: 1px solid var(--rule-2);
+        border-radius: 999px;
+        background: var(--sheet-sunk);
+        padding: .35rem .65rem;
+        color: var(--ink-muted);
+        font-family: inherit;
+        /* 12px is the document floor — see the fontSize scale in
+           tailwind.config.js. */
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: -0.002em;
+        text-transform: none;
+    }
+}
+
+/* Leaflet map chrome */
+.leaflet-container {
+    background: var(--plate) !important;
+    font-family: inherit !important;
+}
+
+.leaflet-popup-content-wrapper {
+    background: var(--plate-rise) !important;
+    border: 1px solid var(--plate-rule) !important;
+    border-radius: 10px !important;
+    padding: 0 !important;
+    color: var(--plate-ink) !important;
+    box-shadow: 0 18px 44px -28px rgba(0,0,0,.9) !important;
+}
+.leaflet-popup-content { margin: 0 !important; width: 280px !important; color: var(--plate-ink) !important; }
+.leaflet-popup-tip-container { display: none; }
+.leaflet-popup-close-button { color: var(--plate-muted) !important; }
+.leaflet-popup-content .plate-popup { margin: 0; }
+
+.leaflet-tooltip {
+    transition: none !important;
+    opacity: 1 !important;
+    background: var(--plate-rise) !important;
+    border: 1px solid var(--plate-rule) !important;
+    color: var(--plate-ink) !important;
+    font-family: inherit !important;
+    font-size: 12px !important;
+    border-radius: 8px !important;
+    box-shadow: 0 18px 44px -28px rgba(0,0,0,.9) !important;
+}
+.leaflet-tooltip-fade { opacity: 1 !important; transition: none !important; }
+.leaflet-tooltip::before { display: none !important; }
+
+.leaflet-control-zoom a {
+    background: var(--plate-rise) !important;
+    color: var(--plate-muted) !important;
+    border-color: var(--plate-rule) !important;
+    border-radius: 0 !important;
+}
+.leaflet-control-zoom a:hover { color: var(--plate-ink) !important; }
+.leaflet-control-attribution {
+    background: rgba(11,17,22,.85) !important;
+    color: var(--plate-muted) !important;
+    font-size: 11px !important;
+}
+.leaflet-control-attribution a { color: var(--plate-muted) !important; }
+
+.custom-cluster-icon:hover { z-index: 99999 !important; }
+.custom-leaflet-tooltip {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.animated-flow { animation: dash-flow 2s linear infinite; }
+@keyframes dash-flow {
+    from { stroke-dashoffset: 40; }
+    to   { stroke-dashoffset: 0; }
+}
+
+svg.lucide { display: inline-block; }
+
+/* Print keeps the report readable on standard paper */
+@media print {
+    .no-print { display: none !important; }
+    body { background: #fff; }
+    .neatline { box-shadow: none; }
+}
