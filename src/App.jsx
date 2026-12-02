@@ -53,9 +53,12 @@ function AppContent() {
     );
 }
 
+// BASE_URL is '/' at a domain root and '/Godavari_atlas/' on GitHub Pages.
+// Without passing it as the router basename, every navigation resolves against
+// the wrong root and 404s on a subpath deploy.
 export default function App() {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
             <LangProvider>
                 <CompareProvider>
                     <AppContent />

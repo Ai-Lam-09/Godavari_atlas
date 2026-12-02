@@ -6,6 +6,7 @@ import ScrollReveal from '../components/shared/ScrollReveal';
 import { generateFactoryPDF } from '../utils/pdfReport';
 import { useCompare } from '../context/CompareContext';
 import { CATEGORY_UNKNOWN } from '../theme/palette';
+import { asset } from '../utils/assetUrl';
 
 const CAT_COLOR  = {
     Red: 'var(--cat-red)', Orange: 'var(--cat-orange)', Green: 'var(--cat-green)',
@@ -78,7 +79,7 @@ export default function ComparePage() {
         }
 
         let cancelled = false;
-        fetch('/data/all_industries_master.json')
+        fetch(asset('data/all_industries_master.json'))
             .then(r => r.json())
             .then(data => {
                 if (cancelled) return;

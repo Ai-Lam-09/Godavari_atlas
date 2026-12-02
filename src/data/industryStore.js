@@ -1,3 +1,5 @@
+import { asset } from '../utils/assetUrl';
+
 /**
  * Single source for the industry dataset.
  *
@@ -7,16 +9,16 @@
  */
 
 const DATA_SOURCES = [
-    '/data/industries/telangana_industries.json',
-    '/data/industries/maharashtra_industries.json',
-    '/data/industries/odisha_industries.json',
-    '/data/industries/madhya_pradesh_industries.json',
-    '/data/industries/karnataka_industries.json',
-    '/data/industries/puducherry_yanam_industries.json',
-    '/data/industries/new_industries_delta.json',
+    'data/industries/telangana_industries.json',
+    'data/industries/maharashtra_industries.json',
+    'data/industries/odisha_industries.json',
+    'data/industries/madhya_pradesh_industries.json',
+    'data/industries/karnataka_industries.json',
+    'data/industries/puducherry_yanam_industries.json',
+    'data/industries/new_industries_delta.json',
 ];
 
-const AP_GEOJSON_SOURCE = '/data/industries/godavari_industries.json';
+const AP_GEOJSON_SOURCE = 'data/industries/godavari_industries.json';
 
 let pending = null;
 
@@ -58,8 +60,8 @@ function jitterCollisions(records) {
 
 async function fetchAll() {
     const [apRes, ...regionResponses] = await Promise.all([
-        fetch(AP_GEOJSON_SOURCE),
-        ...DATA_SOURCES.map(file => fetch(file)),
+        fetch(asset(AP_GEOJSON_SOURCE)),
+        ...DATA_SOURCES.map(file => fetch(asset(file))),
     ]);
 
     const regionArrays = await Promise.all(

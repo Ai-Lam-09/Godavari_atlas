@@ -1,0 +1,67 @@
+name: Deploy to GitHub Pages
+
+# Builds the atlas and publishes it to GitHub Pages on every push to main.
+#
+# Before the first run, set Settings -> Pages -> Build and deployment -> Source
+# to "GitHub Actions". Pages on a PRIVATE repository requires a paid plan; on a
+# public repository it is free.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish rather than cancelling it halfway.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build
+        # Pages serves the site from /<repo>/, so the bundle must be built with
+        # that base or every asset and data file 404s.
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+        run: npm run build
+
+      - name: Add SPA fallback
+        # Pages has no rewrite rules. Without this, a visitor who lands directly
+        # on /map or reloads a facility page gets GitHub's 404 instead of the
+        # app. Serving index.html as 404.html lets the router take over.
+        run: cp dist/index.html dist/404.html
+
+      - name: Disable Jekyll
+        # Otherwise Pages ignores files and folders beginning with an underscore.
+        run: touch dist/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

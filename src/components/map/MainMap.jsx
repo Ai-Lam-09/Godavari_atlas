@@ -10,6 +10,7 @@ import { CATEGORY, CATEGORY_UNKNOWN, categoryColor, MAP, PLATE, RIVER_WEIGHT } f
 import { DAMS } from '../../data/dams';
 import { GHATS } from '../../data/ghats';
 import { STPS } from '../../data/stps';
+import { asset } from '../../utils/assetUrl';
 
 // ─── Canvas heatmap (no external plugin needed) ───────────────────────────────
 function HeatmapLayer({ factories }) {
@@ -336,7 +337,7 @@ export default function MainMap({ layers, filteredFactories, center, zoom, activ
     const districtsFetched= useRef(false);
 
     useEffect(() => {
-        fetch('/data/pollution_stretch.geojson')
+        fetch(asset('data/pollution_stretch.geojson'))
             .then(r => r.json())
             .then(setStretchData)
             .catch(err => console.error('Error loading pollution stretch:', err));
@@ -345,7 +346,7 @@ export default function MainMap({ layers, filteredFactories, center, zoom, activ
     useEffect(() => {
         if (layers.river && !riversFetched.current) {
             riversFetched.current = true;
-            fetch('/data/geo/rivers.json')
+            fetch(asset('data/geo/rivers.json'))
                 .then(r => r.json())
                 .then(setRiversData)
                 .catch(err => { riversFetched.current = false; console.error('Error loading rivers:', err); });
@@ -355,7 +356,7 @@ export default function MainMap({ layers, filteredFactories, center, zoom, activ
     useEffect(() => {
         if (layers.subbasin && !subbasinsFetched.current) {
             subbasinsFetched.current = true;
-            fetch('/data/geo/subbasins.json')
+            fetch(asset('data/geo/subbasins.json'))
                 .then(r => r.json())
                 .then(setSubbasinsData)
                 .catch(err => { subbasinsFetched.current = false; console.error('Error loading subbasins:', err); });
@@ -365,7 +366,7 @@ export default function MainMap({ layers, filteredFactories, center, zoom, activ
     useEffect(() => {
         if (layers.district && !districtsFetched.current) {
             districtsFetched.current = true;
-            fetch('/data/geo/districts.json')
+            fetch(asset('data/geo/districts.json'))
                 .then(r => r.json())
                 .then(setDistrictsData)
                 .catch(err => { districtsFetched.current = false; console.error('Error loading districts:', err); });

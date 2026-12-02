@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, Layers3, Map } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { MAP, ACCENT, INK } from '../../theme/palette';
+import { asset } from '../../utils/assetUrl';
 
 const WIDTH = 760;
 const HEIGHT = 390;
@@ -45,11 +46,11 @@ export default function BasinMapPreview() {
     useEffect(() => {
         let active = true;
         Promise.all([
-            fetch('/data/geo/subbasins.json').then(response => {
+            fetch(asset('data/geo/subbasins.json')).then(response => {
                 if (!response.ok) throw new Error('Sub-basin data unavailable');
                 return response.json();
             }),
-            fetch('/data/geo/rivers.json').then(response => {
+            fetch(asset('data/geo/rivers.json')).then(response => {
                 if (!response.ok) throw new Error('River data unavailable');
                 return response.json();
             }),

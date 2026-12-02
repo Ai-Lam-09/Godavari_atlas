@@ -2,12 +2,13 @@ import { useState, useEffect } from 'react';
 import { MapContainer, TileLayer, Circle, Tooltip, Polyline, CircleMarker } from 'react-leaflet';
 import { MAP, PLATE } from '../../theme/palette';
 import { POLS, POL_FLOWS } from '../../data/pollution';
+import { asset } from '../../utils/assetUrl';
 
 export default function PollutionMap() {
     const [stretchData, setStretchData] = useState(null);
 
     useEffect(() => {
-        fetch('/data/pollution_stretch.geojson')
+        fetch(asset('data/pollution_stretch.geojson'))
             .then(res => res.json())
             .then(data => setStretchData(data))
             .catch(err => console.error("Error loading pollution stretch:", err));

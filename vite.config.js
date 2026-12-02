@@ -1,7 +1,13 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+// Served from a domain root by default (Netlify, nginx, `npm run preview`).
+// GitHub Pages serves from /<repo>/, so the Pages workflow sets VITE_BASE.
+// Keeping it an env var means the same config works for both.
+const base = process.env.VITE_BASE || '/';
+
 export default defineConfig({
+    base,
     plugins: [react()],
     server: {
         port: 5174,
